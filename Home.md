@@ -1,6 +1,4 @@
-
-
-**VendaImoveis - Imobiliária**
+# VendaImoveis - Imobiliária
 
 O VendaImoveis é uma plataforma online que realiza todo o processo de vendas de imoveis. 
 
@@ -11,9 +9,10 @@ A plataforma permite que o proprietário de um imóvel anuncie seu imóvel para 
 
 ### Sobre o Projeto
 
-Nosso projeto foi baseado no sistema "QUINTOANDAR", sistema de venda e alugueis de imoveis.  
+![5andar](https://user-images.githubusercontent.com/22207500/93526681-298a2880-f90e-11ea-91d2-ccfae5a137e1.png) Nosso projeto foi baseado no sistema **"QUINTOANDAR"**, sistema de venda e alugueis de imoveis.  
+
 Daremos preferencia ao **TEMA 1**:
- "Alguém compra "Coisas" de Outro Alguém mediante a pagamento e responsabilização de entrega destas "Coisas"".
+"Alguém compra "Coisas" de Outro Alguém mediante a pagamento e responsabilização de entrega destas "Coisas"".
 
 Observação: O nome "VendaImoveis" é um nome fictício 
  
