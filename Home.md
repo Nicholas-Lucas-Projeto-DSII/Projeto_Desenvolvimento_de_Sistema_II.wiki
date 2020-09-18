@@ -4,7 +4,6 @@ O VendaImoveis é uma plataforma online que realiza o processo de vendas de imov
 
 A plataforma permite que o proprietário de um imóvel anuncie seu imóvel para venda e o comprador pode agendar uma visita disponível para ver o imóvel, realizar o pagamento e ter a garantia de que o imóvel será entregue com segurança.
 
-
 ***
 
 ### Parâmetro do Projeto
